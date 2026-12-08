@@ -9,6 +9,7 @@ authors = [
 
 requires-python = ">=3.14"
 dependencies = [
+    "glfw>=2.11.0",
     "numpy>=2.5.5",
     "pygfx>=0.18.0",
 ]
