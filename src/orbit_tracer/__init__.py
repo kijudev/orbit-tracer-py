@@ -1,7 +1,3 @@
-import pygfx as gfx
+from .app import main
 
-cube = gfx.Mesh(gfx.box_geometry(100, 100, 100), gfx.MeshPhongMaterial(color="#333399"))
-
-
-def main():
-    gfx.show(cube)
+__all__ = ["main"]
